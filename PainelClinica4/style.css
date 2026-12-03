@@ -1,0 +1,270 @@
+/* style.css - Mantém a organização da versão 3.0 e aplica o tema escuro exigido */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #171c24;
+    margin: 0;
+    padding: 20px;
+    color: #e8edf2;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    color: #f1f5f9;
+}
+
+.cabecalho {
+    margin-bottom: 25px;
+}
+
+.cabecalho p {
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+
+form, table, .card-didatico, .stat-card {
+    background: #242c38;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.20);
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #e8edf2;
+}
+
+input, select, button {
+    padding: 10px;
+    border: 1px solid #526174;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input, select {
+    background-color: #151b24;
+    color: #f1f5f9;
+}
+
+input[readonly] {
+    background-color: #303b49;
+    color: #dbe4ee;
+    cursor: not-allowed;
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #219653;
+}
+
+/* Cards de estatísticas */
+.statistics-section {
+    margin-bottom: 25px;
+}
+
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.stat-card {
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    margin-top: 0;
+    color: #cbd5e1;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #69d391;
+    margin: 10px 0 0;
+}
+
+/* Tabela Zebrada */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #465263;
+}
+
+th {
+    background-color: #34495e;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #2b3543;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #242c38;
+}
+
+/* Painel do Desenvolvedor original */
+.developer-panel {
+    margin-top: 40px;
+    border-top: 2px dashed #526174;
+    padding-top: 20px;
+}
+
+.card-didatico {
+    border-left: 5px solid #2980b9;
+    background-color: #242c38;
+}
+
+.card-didatico h3 {
+    color: #8fc7f0;
+}
+
+.card-didatico p {
+    line-height: 1.6;
+}
+
+code {
+    background-color: #151b24;
+    color: #b8dcff;
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+.rodape {
+    margin-top: 35px;
+    padding-top: 15px;
+    border-top: 1px solid #465263;
+    color: #cbd5e1;
+    text-align: center;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+body.tema-claro {
+    background-color: #f4f6f9;
+    color: #222222;
+}
+
+body.tema-claro h1,
+body.tema-claro h2,
+body.tema-claro h3 {
+    color: #222222;
+}
+
+body.tema-claro .cabecalho p {
+    color: #555555;
+}
+
+body.tema-claro form,
+body.tema-claro table,
+body.tema-claro .card-didatico,
+body.tema-claro .stat-card {
+    background-color: #ffffff;
+    color: #222222;
+}
+
+body.tema-claro label {
+    color: #222222;
+}
+
+body.tema-claro input,
+body.tema-claro select {
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #cccccc;
+}
+
+body.tema-claro input[readonly] {
+    background-color: #eeeeee;
+    color: #555555;
+}
+
+body.tema-claro th {
+    background-color: #dce6f1;
+    color: #222222;
+}
+
+body.tema-claro td {
+    border-bottom: 1px solid #dddddd;
+}
+
+body.tema-claro tbody tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+body.tema-claro tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+body.tema-claro .stat-card h3 {
+    color: #444444;
+}
+
+body.tema-claro .stat-card p {
+    color: #219653;
+}
+
+body.tema-claro .card-didatico h3 {
+    color: #2980b9;
+}
+
+body.tema-claro code {
+    background-color: #eeeeee;
+    color: #174b75;
+}
+
+body.tema-claro .rodape {
+    color: #555555;
+    border-top: 1px solid #cccccc;
+}
