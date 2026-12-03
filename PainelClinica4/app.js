@@ -1,6 +1,7 @@
 
 //Nome:Lucas Rodrigues Garcia | Prontuário: SP3202101
 //Link do Video:
+
 import Paciente from "./Paciente.js"
 import PacienteConvenio from "./PacienteConvenio.js"
 import PacienteParticular from "./PacienteParticular.js"
